@@ -1,0 +1,14 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#1f2937" stroke="#0d9488" stroke-width="2"/>
+  <text x="600" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="72" fill="#f9fafb" text-anchor="middle" font-weight="bold">👁️ Colorblind Safe Palettes</text>
+  <text x="600" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="30" fill="#d1d5db" text-anchor="middle">Simulate protanopia, deuteranopia &amp; tritanopia — keep every color pair apart</text>
+  <g font-family="monospace" font-size="26" fill="#f9fafb" text-anchor="middle">
+    <rect x="330" y="380" width="90" height="90" rx="10" fill="#E69F00"/>
+    <rect x="440" y="380" width="90" height="90" rx="10" fill="#56B4E9"/>
+    <rect x="550" y="380" width="90" height="90" rx="10" fill="#009E73"/>
+    <rect x="660" y="380" width="90" height="90" rx="10" fill="#0072B2"/>
+    <rect x="770" y="380" width="90" height="90" rx="10" fill="#D55E00"/>
+  </g>
+  <text x="600" y="530" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#9ca3af" text-anchor="middle">itsjust.tools — single-purpose web tools</text>
+</svg>
